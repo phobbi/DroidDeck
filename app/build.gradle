@@ -199,6 +199,8 @@ android {
         release {
             minifyEnabled false
             signingConfig signingConfigs.testkey
+            applicationIdSuffix '.monitortest'
+            resValue 'string', 'app_name', 'DroidDeck Monitor Test'
         }
     }
 
